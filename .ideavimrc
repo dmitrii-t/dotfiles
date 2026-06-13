@@ -1,0 +1,30 @@
+set hls
+set ignorecase smartcase
+set incsearch
+set showmode
+# Relative line numbers
+set number
+set relativenumber
+" minimum nr. of lines above and below cursor
+set so=7
+
+" enable vim-surround plugin
+set surround
+
+set ideajoin
+
+" easy system clipboard copy/paster
+noremap <Space>y "*y
+noremap <Space>Y "*Y
+noremap <Space>p "*p
+noremap <Space>P "*P
+
+nnoremap <Space>d :action CloseContent<CR>
+nnoremap <Space>f :action FileStructurePopup<CR>
+nnoremap <Space>a :action GotoAction<CR>
+nnoremap <Space>j :action GotoClass<CR>
+nnoremap <Space>k :action GotoSymbol<CR>
+nnoremap <Space>l :action GotoFile<CR>
+nnoremap <Space>h :action RecentFiles<CR>
+nnoremap <Space>r :action RenameElement<CR>
+nnoremap <Space>g  :action Generate<CR>
